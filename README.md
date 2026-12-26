@@ -39,7 +39,7 @@ other type — Ream's `RpcRouter` answers 415) and resolves an empty reply: the
 204 a server answers a notification, or an all-notification batch, with. A
 notification's entry in a batch result is `{ ok: true, value: undefined }`.
 
-> In the browser, prefer `@c9up/aurora`'s `createRpcClient` — it wires aurora's
+> In the browser, prefer `createRpcClient` from `@c9up/aurora/rpc` — it wires aurora's
 > `HttpClient` (base URL, auth headers, timeouts) as the transport and pairs with
 > `command()`.
 
