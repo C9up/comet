@@ -97,8 +97,7 @@ export interface RpcCall<T = unknown> {
 
 /** A settled batch entry — the result, or the JSON-RPC error for that call. */
 export type RpcResult<T = unknown> =
-	| { ok: true; value: T }
-	| { ok: false; error: RpcError };
+	{ ok: true; value: T } | { ok: false; error: RpcError };
 
 /** {@link RpcCallOptions} with the validator that types the result. */
 export type RpcParsedCallOptions<T> = RpcCallOptions<T> & {
